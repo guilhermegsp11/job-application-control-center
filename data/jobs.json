@@ -1,6 +1,84 @@
 {
-  "updated": "2026-12-24T07:56:07.980171+00:00",
+  "updated": "2026-12-25T14:28:31.533379+00:00",
   "jobs": [
+    {
+      "title": "Partner Sales Director",
+      "company": "Kong",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/kong/partner-sales-director-berlin-368348",
+      "postedAt": "2026-12-25",
+      "source": "Arbeitnow",
+      "salary": "",
+      "match": 76,
+      "reason": "Keyword evidence: partnership, go-to-market, channel, event, b2b, enablement. Preliminary estimate, not an AI/CV assessment.",
+      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
+      "status": "new"
+    },
+    {
+      "title": "Product Marketing Manager (m/f/d)",
+      "company": "Berlitz",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/berlitz/product-marketing-manager-berlin-358913",
+      "postedAt": "2026-12-24",
+      "source": "Arbeitnow",
+      "salary": "",
+      "match": 94,
+      "reason": "Keyword evidence: brand, campaign, channel, product launch, stakeholder, b2b, training, education. Preliminary estimate, not an AI/CV assessment.",
+      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
+      "status": "new"
+    },
+    {
+      "title": "Senior Manager Reactivation Strategy ( all genders)",
+      "company": "hellofresh",
+      "location": "Berlin, Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-manager-reactivation-strategy-all-genders-berlin-berlin-460393",
+      "postedAt": "2026-12-24",
+      "source": "Arbeitnow",
+      "salary": "",
+      "match": 89,
+      "reason": "Keyword evidence: brand, campaign, channel, stakeholder, budget, international, analytics, creative. Preliminary estimate, not an AI/CV assessment.",
+      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
+      "status": "new"
+    },
+    {
+      "title": "Director of Engineering, Communications",
+      "company": "hellofresh",
+      "location": "Berlin, Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-of-engineering-communications-berlin-berlin-488923",
+      "postedAt": "2026-12-24",
+      "source": "Arbeitnow",
+      "salary": "",
+      "match": 78,
+      "reason": "Keyword evidence: channel, stakeholder, budget, event, sports, consumer, training. Preliminary estimate, not an AI/CV assessment.",
+      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
+      "status": "new"
+    },
+    {
+      "title": "Talent Operations & Enablement Partner",
+      "company": "N8N",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/n8n/talent-operations-enablement-partner-germany-112091",
+      "postedAt": "2026-12-24",
+      "source": "Arbeitnow",
+      "salary": "",
+      "match": 74,
+      "reason": "Keyword evidence: stakeholder, event, training, enablement, community. Preliminary estimate, not an AI/CV assessment.",
+      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
+      "status": "new"
+    },
+    {
+      "title": "Founders Associate Marketing (m/w/d)",
+      "company": "Planeco",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/planeco/founders-associate-marketing-germany-44036",
+      "postedAt": "2026-12-24",
+      "source": "Arbeitnow",
+      "salary": "",
+      "match": 70,
+      "reason": "Keyword evidence: brand, content, creative. Preliminary estimate, not an AI/CV assessment.",
+      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
+      "status": "new"
+    },
     {
       "title": "Senior Digital Marketing Manager (w/m/d)",
       "company": "Miebach Consulting GmbH",
@@ -28,19 +106,6 @@
       "status": "new"
     },
     {
-      "title": "Growth Marketer - LinkedIn Ads",
-      "company": "Alan",
-      "location": "Anywhere in France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alan/growth-marketer-linkedin-ads-anywhere-in-france-497745",
-      "postedAt": "2026-12-23",
-      "source": "Arbeitnow",
-      "salary": "",
-      "match": 80,
-      "reason": "Keyword evidence: partnership, campaign, channel, stakeholder, budget, event, b2b, international. Preliminary estimate, not an AI/CV assessment.",
-      "gaps": "Confirm remote eligibility for Germany. Verify salary (target €85k+), German requirements and seniority.",
-      "status": "new"
-    },
-    {
       "title": "Brand & Communications Manager (m/f/d)",
       "company": "b2venture GmbH",
       "location": "Berlin",
@@ -51,6 +116,19 @@
       "match": 80,
       "reason": "Keyword evidence: brand, channel, stakeholder, agency, event, content, creative, community. Preliminary estimate, not an AI/CV assessment.",
       "gaps": "Verify salary (target €85k+), German requirements and seniority.",
+      "status": "new"
+    },
+    {
+      "title": "Growth Marketer - LinkedIn Ads",
+      "company": "Alan",
+      "location": "Anywhere in France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/growth-marketer-linkedin-ads-anywhere-in-france-497745",
+      "postedAt": "2026-12-23",
+      "source": "Arbeitnow",
+      "salary": "",
+      "match": 80,
+      "reason": "Keyword evidence: partnership, campaign, channel, stakeholder, budget, event, b2b, international. Preliminary estimate, not an AI/CV assessment.",
+      "gaps": "Confirm remote eligibility for Germany. Verify salary (target €85k+), German requirements and seniority.",
       "status": "new"
     },
     {
@@ -93,19 +171,6 @@
       "status": "new"
     },
     {
-      "title": "AI Transformation Lead (m/f/d) – AI Platform & Enablement",
-      "company": "wetter.com Group GmbH",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/wettercom-group-gmbh/ai-transformation-lead-ai-platform-enablement-munich-320923",
-      "postedAt": "2026-12-23",
-      "source": "Arbeitnow",
-      "salary": "",
-      "match": 71,
-      "reason": "Keyword evidence: budget, enablement. Preliminary estimate, not an AI/CV assessment.",
-      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
-      "status": "new"
-    },
-    {
       "title": "Senior Product Manager - Invoicing and Partner Payouts (m/f/d)",
       "company": "Lyft",
       "location": "Berlin",
@@ -141,6 +206,19 @@
       "salary": "",
       "match": 71,
       "reason": "Keyword evidence: partnership, stakeholder. Preliminary estimate, not an AI/CV assessment.",
+      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
+      "status": "new"
+    },
+    {
+      "title": "AI Transformation Lead (m/f/d) – AI Platform & Enablement",
+      "company": "wetter.com Group GmbH",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/wettercom-group-gmbh/ai-transformation-lead-ai-platform-enablement-munich-320923",
+      "postedAt": "2026-12-23",
+      "source": "Arbeitnow",
+      "salary": "",
+      "match": 71,
+      "reason": "Keyword evidence: budget, enablement. Preliminary estimate, not an AI/CV assessment.",
       "gaps": "Verify salary (target €85k+), German requirements and seniority.",
       "status": "new"
     },
@@ -3820,84 +3898,6 @@
       "salary": "",
       "match": 76,
       "reason": "Keyword evidence: brand, training. Preliminary estimate, not an AI/CV assessment.",
-      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
-      "status": "new"
-    },
-    {
-      "title": "Partner Delivery Manager | Remote | Europe",
-      "company": "N8N",
-      "location": "Berlin, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/n8n/partner-delivery-manager-remote-europe-berlin-238845",
-      "postedAt": "2026-12-01",
-      "source": "Arbeitnow",
-      "salary": "",
-      "match": 74,
-      "reason": "Keyword evidence: partnership, stakeholder, event, enablement, community. Preliminary estimate, not an AI/CV assessment.",
-      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
-      "status": "new"
-    },
-    {
-      "title": "Trainee Influencer Marketing",
-      "company": "NET TALENTS GmbH",
-      "location": "Hamburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/net-talents-gmbh/trainee-influencer-marketing-hamburg-245757",
-      "postedAt": "2026-12-01",
-      "source": "Arbeitnow",
-      "salary": "",
-      "match": 72,
-      "reason": "Keyword evidence: brand, event, international, creator. Preliminary estimate, not an AI/CV assessment.",
-      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
-      "status": "new"
-    },
-    {
-      "title": "Multimedia-Redakteur (m/w/d) für unser Content-Marketing-Team",
-      "company": "Edelstoff Media GmbH",
-      "location": "Hamburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/edelstoff-media-gmbh/multimedia-redakteur-fur-unser-content-marketing-team-hamburg-464758",
-      "postedAt": "2026-12-01",
-      "source": "Arbeitnow",
-      "salary": "",
-      "match": 72,
-      "reason": "Keyword evidence: event, sports, b2b, content. Preliminary estimate, not an AI/CV assessment.",
-      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
-      "status": "new"
-    },
-    {
-      "title": "Head of (Performance) Marketing (w/m/x)",
-      "company": "Inspyr GmbH (drink&paint)",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/inspyr-gmbh-drinkpaint/head-of-performance-marketing-berlin-422181",
-      "postedAt": "2026-12-01",
-      "source": "Arbeitnow",
-      "salary": "",
-      "match": 71,
-      "reason": "Keyword evidence: brand, budget. Preliminary estimate, not an AI/CV assessment.",
-      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
-      "status": "new"
-    },
-    {
-      "title": "(Senior) International Marketing Manager (m/f/d) -Southern Europe",
-      "company": "Wellster Healthtech Group",
-      "location": "München, Bayern, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/wellster-healthtech-group/senior-international-marketing-manager-southern-europe-munchen-409491",
-      "postedAt": "2026-11-30",
-      "source": "Arbeitnow",
-      "salary": "",
-      "match": 85,
-      "reason": "Keyword evidence: campaign, channel, budget, international, creative. Preliminary estimate, not an AI/CV assessment.",
-      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
-      "status": "new"
-    },
-    {
-      "title": "(Senior) Performance Marketing Manager (m/w/d)",
-      "company": "Headstart Collective GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/headstart-collective-gmbh/senior-performance-marketing-manager-berlin-230856",
-      "postedAt": "2026-11-30",
-      "source": "Arbeitnow",
-      "salary": "",
-      "match": 83,
-      "reason": "Keyword evidence: budget, event, content, creative. Preliminary estimate, not an AI/CV assessment.",
       "gaps": "Verify salary (target €85k+), German requirements and seniority.",
       "status": "new"
     }
