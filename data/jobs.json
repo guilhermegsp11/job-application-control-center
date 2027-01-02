@@ -1,6 +1,45 @@
 {
-  "updated": "2027-01-01T15:31:30.350616+00:00",
+  "updated": "2027-01-02T14:13:43.346259+00:00",
   "jobs": [
+    {
+      "title": "Growth Marketing Manager, AI Inference",
+      "company": "Nebius",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/nebius/growth-marketing-manager-ai-inference-berlin-21128",
+      "postedAt": "2027-01-02",
+      "source": "Arbeitnow",
+      "salary": "",
+      "match": 90,
+      "reason": "Keyword evidence: campaign, channel, budget, b2b, training, international, analytics, content. Preliminary estimate, not an AI/CV assessment.",
+      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
+      "status": "new"
+    },
+    {
+      "title": "(Senior) MSP Partner Manager Germany (m/f/x)",
+      "company": "Eye Security",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/eye-security/senior-msp-partner-manager-germany-berlin-40499",
+      "postedAt": "2027-01-02",
+      "source": "Arbeitnow",
+      "salary": "",
+      "match": 77,
+      "reason": "Keyword evidence: partnership, go-to-market, channel, event, international. Preliminary estimate, not an AI/CV assessment.",
+      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
+      "status": "new"
+    },
+    {
+      "title": "Technical Product Trainer & Enablement Specialist",
+      "company": "Parloa",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/parloa/technical-product-trainer-enablement-specialist-berlin-47997",
+      "postedAt": "2027-01-02",
+      "source": "Arbeitnow",
+      "salary": "",
+      "match": 76,
+      "reason": "Keyword evidence: brand, stakeholder, b2b, training, enablement, content. Preliminary estimate, not an AI/CV assessment.",
+      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
+      "status": "new"
+    },
     {
       "title": "Communications Lead",
       "company": "Peec AI",
@@ -3859,45 +3898,6 @@
       "salary": "",
       "match": 72,
       "reason": "Keyword evidence: brand, international, creative, community. Preliminary estimate, not an AI/CV assessment.",
-      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
-      "status": "new"
-    },
-    {
-      "title": "Praktikum Marketing – KI Accelerator",
-      "company": "Startplatz Köln GmbH",
-      "location": "Cologne",
-      "url": "https://www.arbeitnow.com/jobs/companies/startplatz-koln-gmbh/praktikum-marketing-ki-accelerator-cologne-130943",
-      "postedAt": "2026-12-04",
-      "source": "Arbeitnow",
-      "salary": "",
-      "match": 70,
-      "reason": "Keyword evidence: event, content, community. Preliminary estimate, not an AI/CV assessment.",
-      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
-      "status": "new"
-    },
-    {
-      "title": "Head of Field & Partner Marketing (Remote East Coast / Central)",
-      "company": "N8N",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/n8n/head-of-field-partner-marketing-remote-east-coast-central-germany-894",
-      "postedAt": "2026-12-03",
-      "source": "Arbeitnow",
-      "salary": "",
-      "match": 96,
-      "reason": "Keyword evidence: partnership, go-to-market, field marketing, channel, stakeholder, budget, agency, event. Preliminary estimate, not an AI/CV assessment.",
-      "gaps": "Verify salary (target €85k+), German requirements and seniority.",
-      "status": "new"
-    },
-    {
-      "title": "Head of Field & Partner Marketing (Remote Europe)",
-      "company": "N8N",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/n8n/head-of-field-partner-marketing-remote-europe-germany-372522",
-      "postedAt": "2026-12-03",
-      "source": "Arbeitnow",
-      "salary": "",
-      "match": 96,
-      "reason": "Keyword evidence: partnership, go-to-market, field marketing, channel, stakeholder, budget, agency, event. Preliminary estimate, not an AI/CV assessment.",
       "gaps": "Verify salary (target €85k+), German requirements and seniority.",
       "status": "new"
     }
